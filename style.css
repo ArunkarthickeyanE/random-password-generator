@@ -1,0 +1,76 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+body{
+    background:linear-gradient(black,rgb(50, 49, 49),black);
+}
+
+.continer{
+    margin:150px auto;
+    width:500px;
+    height:400px;
+    background-color: #073b4c;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgb(45, 67, 55);
+}
+.header{
+    font-size: 50px;
+    color: white;
+}
+.green{
+    display: block;
+    color:#06d6a0;
+
+}
+.para{
+    color: rgb(86, 87, 87);
+    margin: 10px 0;
+}
+#btn{
+    background-color: #ffb703;
+    border:none;
+    padding: 8px;
+    border-radius: 2px;
+    margin-top: 10px;
+}
+#btn:hover{
+    background-color:#f77f00 ;
+    cursor: pointer;
+    box-shadow: 0 0 3px black;
+}
+hr{
+    margin:20px 0;
+    color: rgb(154, 154, 51);
+}
+.inp{
+    display: flex;
+    flex-direction: column;
+    margin:30px;
+}
+#pass1, #pass2{
+    margin:0 auto;
+    background-color: #11232f;
+    width:200px;
+    color: white;
+    height: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+}
+#input-el1, #input-el2{
+    
+    width:60px;
+    height: 20px;
+    border:none;
+    background-color: antiquewhite;
+    margin:15px auto;
+
+}
+#input-el1:hover, #input-el2:hover{
+    cursor: pointer;
+    background-color: #3f5438;
+}
